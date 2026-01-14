@@ -1,0 +1,17 @@
+bin/
+build/
+*.log
+*.tmp
+.env
+.DS_Store
+node_modules/
+dist/
+.git
+*.exe
+*.dll
+*.so
+vendor/
+data/
+**/.cache
+**/.idea
+**/*.swp
